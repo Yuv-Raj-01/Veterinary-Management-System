@@ -48,4 +48,4 @@ This code is written in Visual Studio Code so prefer to use this in Visual Studi
 
 Contact info:
 Designed by Yuvraj Yadav.
-rajyadav252501@gmail.com
+yuv.raj25013@gmail.com

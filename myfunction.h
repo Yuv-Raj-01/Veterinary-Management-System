@@ -1,4 +1,4 @@
-#include "varification.h"
+#include "verification.h"
 #include "myclass.h"
 #include "fileread.h"
 

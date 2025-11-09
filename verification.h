@@ -3,14 +3,14 @@
 #include <ctime>
 using namespace std;
 
-// Function for phone no varification
+// Function for phone no verification
 bool is_valid_phone_no(const string &phone) {
     regex phone_pattern("^\\d{11}$");
     return regex_match(phone, phone_pattern);
     
 }
 
-// Function for date varification
+// Function for date verification
 bool is_valid_date_format(const string& date) {
     regex datePattern("^(\\d{2})-(\\d{2})-(\\d{4})$");
     smatch match;
@@ -72,7 +72,7 @@ bool is_valid_time(const string& time) {
     return regex_match(time, timePattern);
 }
 
-// Function for name varification
+// Function for name verification
 bool is_valid_full_name(const string &name) {
     regex name_pattern ("^[A-Za-z ]+$");
     return regex_match(name, name_pattern);
@@ -80,7 +80,7 @@ bool is_valid_full_name(const string &name) {
 }
 
 
-// Function for email varification
+// Function for email verification
 bool is_valid_email(const string &email) {
     regex email_pattern ("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
     return regex_match(email, email_pattern);
